@@ -1,0 +1,68 @@
+<h2>Add Room</h2>
+
+<div class="success" *ngIf="successMessage">
+    {{ successMessage }}
+</div>
+
+<form
+  #roomForm="ngForm"
+  (ngSubmit)="addRoom(roomForm)"
+  class="card">
+
+<label>Room Number</label> <br>
+<input
+  type="number"
+  name = "roomNumber"
+  placeholder="Room Number"
+  [(ngModel)]="roomNumber"
+  required>
+
+<br>
+
+<label>Room Type</label> <br>
+<input
+  type="text"
+  name="roomType"
+  placeholder="Room Type"
+  [(ngModel)]="roomType"
+  minlength="3"
+  required
+  #roomTypeInput="ngModel">
+
+  <div *ngIf="roomTypeInput.invalid && roomTypeInput.touched || roomForm.submitted">
+  <small *ngIf="roomTypeInput.errors?.['required']">
+    Room Type is required
+  </small>
+
+  <small *ngIf="roomTypeInput.errors?.['minlength']">
+    Minimum 3 characters required
+  </small>
+
+  </div>
+
+<br>
+
+<label>Room Price</label><br>
+<input
+  type="number"
+  name="price"
+  placeholder="Price"
+  [(ngModel)]="price"
+  required>
+
+<br>
+
+<label>Amenities</label> <br>
+<input
+  type="text"
+  name="amenities"
+  placeholder="Amenities"
+  [(ngModel)]="amenities">
+
+<br>
+
+<button
+  type="submit"
+  [disabled]="roomForm.invalid"> Add Room </button>
+
+</form>

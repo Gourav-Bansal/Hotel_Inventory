@@ -1,0 +1,40 @@
+.home{
+
+text-align:center;
+margin-top:80px;
+
+}
+
+.home h1{
+
+color:#1565c0;
+font-size:40px;
+
+}
+
+.home p{
+
+font-size:20px;
+color:gray;
+
+}
+
+h3{
+    text-align: center;
+}
+
+table{
+width: 100%;
+border-collapse: collapse;
+}
+
+th,td{
+padding: 12px;
+border: 1px solid gray;
+text-align: center;
+}
+
+th{
+background: #1976d2;    
+color: white;
+}

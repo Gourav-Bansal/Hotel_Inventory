@@ -1,0 +1,53 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "roomNumber": 101,
+      "roomType": "Suite",
+      "price": 4000,
+      "amenities": "Pool"
+    },
+    {
+      "id": 2,
+      "roomNumber": 102,
+      "roomType": "Deluxe",
+      "price": 2500,
+      "amenities": "AC"
+    },
+    {
+      "id": 3,
+      "roomNumber": 103,
+      "roomType": "Regular",
+      "price": 1000,
+      "amenities": "Food availability"
+    },
+    {
+      "roomNumber": 105,
+      "roomType": "Regular",
+      "price": 1000,
+      "amenities": "Food",
+      "id": 4
+    },
+    {
+      "roomNumber": 107,
+      "roomType": "Deluxe",
+      "price": 2000,
+      "amenities": "wifi",
+      "id": 5
+    },
+    {
+      "roomNumber": 110,
+      "roomType": "Suite",
+      "price": 4000,
+      "amenities": "Pool",
+      "id": 6
+    },
+    {
+      "roomNumber": 115,
+      "roomType": "Suite",
+      "price": 4000,
+      "amenities": "Pool",
+      "id": 7
+    }
+  ]
+}
